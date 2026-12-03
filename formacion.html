@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formación para equipos — Praxio PSN Consulting</title>
+<meta name="description" content="Talleres y formación para equipos de Praxio PSN Consulting. Talleres de Psicosocionomía y Análisis Transaccional sobre comunicación, reconocimiento, liderazgo y cambio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+--graphite:#1C2B39;
+--graphite-70: rgba(28,43,57,0.72);
+--graphite-45: rgba(28,43,57,0.48);
+--graphite-12: rgba(28,43,57,0.12);
+--sage:#7A9B7E;
+--sage-dark:#5f7d63;
+--bone:#F4F2EE;
+--white:#FFFFFF;
+}
+
+*{ box-sizing: border-box; }
+
+html, body{
+margin:0;
+padding:0;
+background: var(--bone);
+color: var(--graphite);
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+-webkit-font-smoothing: antialiased;
+}
+
+a{ color: inherit; }
+
+.page{
+max-width: 1280px;
+margin: 0 auto;
+padding: clamp(20px, 4vw, 48px) clamp(20px, 5vw, 64px);
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+gap: clamp(20px, 3vh, 34px);
+}
+
+.brand-row{
+display:flex;
+align-items:center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 16px;
+}
+
+.wordmark{
+display:flex;
+align-items:center;
+gap: 14px;
+}
+
+.glyph{ flex-shrink:0; }
+
+.wordmark-text{
+line-height: 1;
+display:flex;
+align-items:baseline;
+gap: 8px;
+flex-wrap: wrap;
+}
+
+.wordmark-text .praxio{
+font-size: 21px;
+font-weight: 600;
+letter-spacing: -0.01em;
+color: var(--graphite);
+}
+
+.wordmark-text .descriptor{
+font-size: 12px;
+font-weight: 500;
+letter-spacing: 0.16em;
+color: var(--sage-dark);
+}
+
+.discipline-tag{
+font-size: 11px;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--graphite-45);
+border: 1px solid var(--graphite-12);
+border-radius: 100px;
+padding: 7px 16px;
+white-space: nowrap;
+}
+
+.balance-rule{
+display:flex;
+align-items:center;
+gap: 14px;
+}
+.balance-rule .line{
+flex:1;
+height:1px;
+background: var(--graphite-12);
+}
+.balance-rule .dot{
+width:5px; height:5px; border-radius:50%;
+background: var(--sage);
+flex-shrink:0;
+}
+
+.hero{
+display:grid;
+grid-template-columns: 1.05fr 0.95fr;
+gap: clamp(28px, 5vw, 72px);
+align-items: start;
+}
+
+.hero h1{
+font-size: clamp(28px, 3.4vw, 42px);
+line-height: 1.18;
+font-weight: 600;
+letter-spacing: -0.015em;
+margin: 0 0 20px 0;
+max-width: 15ch;
+}
+
+.hero .lede{
+font-size: 16px;
+line-height: 1.65;
+color: var(--graphite-70);
+max-width: 46ch;
+margin: 0 0 18px 0;
+}
+
+.hero .lede strong{
+color: var(--graphite);
+font-weight: 600;
+}
+
+.hero .lede-quote{
+font-size: 18px;
+font-weight: 500;
+font-style: italic;
+line-height: 1.55;
+color: var(--graphite);
+max-width: 46ch;
+margin: 0 0 18px 0;
+padding-left: 16px;
+border-left: 2px solid var(--sage);
+}
+
+.concept-note{
+font-size: 13.5px;
+line-height: 1.6;
+color: var(--graphite-45);
+max-width: 44ch;
+padding-left: 16px;
+border-left: 2px solid var(--sage);
+}
+
+.concept-note strong{
+color: var(--graphite);
+font-weight: 600;
+}
+
+.pillars-block h2{
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--graphite-45);
+margin: 0 0 18px 0;
+}
+
+.pillars{
+display:flex;
+flex-direction: column;
+gap: 0;
+border-top: 1px solid var(--graphite-12);
+}
+
+.pillar{
+display:grid;
+grid-template-columns: 84px 1fr;
+gap: 18px;
+padding: 16px 0;
+border-bottom: 1px solid var(--graphite-12);
+}
+
+.pillar .tag{
+font-size: 12px;
+font-weight: 600;
+letter-spacing: 0.04em;
+color: var(--sage-dark);
+padding-top: 1px;
+}
+
+.pillar p{
+margin:0;
+font-size: 14.5px;
+line-height: 1.55;
+color: var(--graphite-70);
+}
+
+.pillar p strong{
+color: var(--graphite);
+font-weight: 600;
+}
+
+.impact-note{
+margin-top: 18px;
+font-size: 15.5px;
+line-height: 1.6;
+color: var(--graphite-70);
+}
+
+.who-band{
+background: var(--graphite);
+color: var(--bone);
+border-radius: 6px;
+padding: clamp(22px, 3.4vw, 30px) clamp(24px, 4vw, 40px);
+display:grid;
+grid-template-columns: 200px 1fr;
+gap: clamp(20px, 4vw, 48px);
+align-items: center;
+}
+
+.who-band h2{
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--sage);
+margin: 0;
+}
+
+.who-band p{
+margin:0;
+font-size: 15.5px;
+line-height: 1.6;
+color: rgba(244,242,238,0.88);
+max-width: 68ch;
+}
+
+.who-band p strong{
+color: var(--white);
+font-weight: 600;
+}
+
+.contact{
+display:grid;
+grid-template-columns: 1fr auto;
+align-items: end;
+gap: 24px;
+padding-top: 4px;
+}
+
+.contact-id .name{
+font-size: 19px;
+font-weight: 600;
+margin: 0 0 3px 0;
+color: var(--graphite);
+}
+
+.contact-id .role{
+font-size: 13.5px;
+color: var(--graphite-45);
+margin: 0 0 16px 0;
+}
+
+.contact-links{
+display:flex;
+gap: 28px;
+flex-wrap: wrap;
+}
+
+.contact-links a{
+display:flex;
+flex-direction: column;
+gap: 3px;
+text-decoration: none;
+}
+
+.contact-links .label{
+font-size: 10.5px;
+font-weight: 600;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: var(--graphite-45);
+}
+
+.contact-links .value{
+font-size: 14.5px;
+font-weight: 500;
+color: var(--graphite);
+border-bottom: 1px solid transparent;
+transition: border-color .15s ease, color .15s ease;
+}
+
+.contact-links a:hover .value{
+color: var(--sage-dark);
+border-bottom-color: var(--sage);
+}
+
+.contact-firm{
+text-align: right;
+font-size: 11.5px;
+line-height: 1.5;
+color: var(--graphite-45);
+white-space: nowrap;
+}
+
+.contact-firm .firm-name{
+font-weight: 600;
+color: var(--graphite-70);
+}
+
+.process-block{
+padding-top: 4px;
+}
+
+.process-block h2{
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--graphite-45);
+margin: 0 0 20px 0;
+}
+
+.process-steps{
+display:grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 28px;
+}
+
+.step{
+border-top: 2px solid var(--sage);
+padding-top: 14px;
+}
+
+.step-number{
+font-size: 12px;
+font-weight: 600;
+color: var(--sage-dark);
+letter-spacing: 0.04em;
+margin-bottom: 6px;
+}
+
+.step-name{
+font-size: 15px;
+font-weight: 600;
+color: var(--graphite);
+margin-bottom: 8px;
+}
+
+.step p{
+margin:0;
+font-size: 13.5px;
+line-height: 1.55;
+color: var(--graphite-70);
+}
+
+.cta-band{
+display:flex;
+align-items:center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 16px;
+padding: 6px 2px 0 2px;
+}
+
+.cta-text{
+font-size: 16px;
+font-weight: 500;
+color: var(--graphite);
+margin:0;
+}
+
+.cta-button{
+display:inline-flex;
+align-items:center;
+gap:8px;
+background: var(--graphite);
+color: var(--bone);
+text-decoration:none;
+font-size: 14px;
+font-weight: 600;
+padding: 13px 26px;
+border-radius: 100px;
+transition: background .15s ease;
+white-space: nowrap;
+}
+
+.cta-button:hover{
+background: var(--sage-dark);
+}
+
+.bio-block{
+display:flex;
+align-items:center;
+gap: 24px;
+padding: 4px 2px 0 2px;
+}
+
+.bio-photo{
+width: 96px;
+height: 120px;
+object-fit: cover;
+border-radius: 6px;
+flex-shrink: 0;
+}
+
+.bio-text{
+margin:0;
+font-size: 14px;
+line-height: 1.6;
+color: var(--graphite-70);
+max-width: 62ch;
+}
+
+@media (max-width: 880px){
+.hero{ grid-template-columns: 1fr; gap: 30px; }
+.who-band{ grid-template-columns: 1fr; gap: 10px; }
+.pillar{ grid-template-columns: 70px 1fr; }
+.contact{ grid-template-columns: 1fr; }
+.contact-firm{ text-align: left; }
+.process-steps{ grid-template-columns: repeat(2, 1fr); gap: 24px; }
+}
+
+@media (max-width: 520px){
+.contact-links{ gap: 20px; }
+.discipline-tag{ display:none; }
+.process-steps{ grid-template-columns: 1fr; gap: 22px; }
+.cta-band{ flex-direction: column; align-items: flex-start; }
+.bio-block{ flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: no-preference){
+.page > *{
+animation: rise .5s ease both;
+}
+.page > *:nth-child(2){ animation-delay: .04s; }
+.page > *:nth-child(3){ animation-delay: .08s; }
+.page > *:nth-child(4){ animation-delay: .12s; }
+.page > *:nth-child(5){ animation-delay: .16s; }
+.page > *:nth-child(6){ animation-delay: .2s; }
+.page > *:nth-child(7){ animation-delay: .24s; }
+.page > *:nth-child(8){ animation-delay: .28s; }
+.page > *:nth-child(9){ animation-delay: .32s; }
+@keyframes rise{
+from{ opacity:0; transform: translateY(6px); }
+to{ opacity:1; transform: translateY(0); }
+}
+}
+
+
+.site-nav{display:flex;gap:26px;align-items:center;}
+.site-nav a{font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:var(--graphite-45);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease;}
+.site-nav a:hover{color:var(--graphite);}
+.site-nav a[aria-current="page"]{color:var(--graphite);border-bottom-color:var(--sage);}
+.catalog-block h2{font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--graphite-45);margin:0 0 8px 0;}
+.catalog-intro{margin:0 0 20px 0;font-size:15.5px;line-height:1.6;color:var(--graphite-70);max-width:70ch;}
+.workshops{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,5vw,72px);border-top:1px solid var(--graphite-12);}
+.workshop{display:grid;grid-template-columns:34px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--graphite-12);align-items:start;}
+.workshop .num{font-size:12px;font-weight:600;color:var(--sage-dark);padding-top:2px;}
+.workshop h3{font-size:15.5px;font-weight:600;margin:0 0 5px 0;color:var(--graphite);}
+.workshop p{margin:0;font-size:14px;line-height:1.55;color:var(--graphite-70);}
+.workshop .dur{font-size:12px;font-weight:600;letter-spacing:0.04em;color:var(--graphite-45);white-space:nowrap;padding-top:2px;}
+.bridge-link{color:var(--white);font-weight:600;text-decoration:none;border-bottom:1px solid var(--sage);}
+@media (max-width:880px){.workshops{grid-template-columns:1fr;}}
+@media (max-width:520px){.workshop{grid-template-columns:30px 1fr;}.workshop .dur{grid-column:2;}.site-nav{gap:18px;}}
+
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<div class="brand-row">
+<div class="wordmark">
+<svg class="glyph" width="34" height="34" viewBox="0 0 567 567" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M283,136.5 C196.5,205 196.5,361 283,429.5" stroke="#1C2B39" stroke-width="35" stroke-linecap="round"/>
+<path d="M283,136.5 C369.5,205 369.5,361 283,429.5" stroke="#7A9B7E" stroke-width="35" stroke-linecap="round"/>
+<circle cx="283" cy="283" r="25" fill="#7A9B7E"/>
+</svg>
+<div class="wordmark-text">
+<span class="praxio">Praxio</span><span class="descriptor">PSN CONSULTING</span>
+</div>
+</div>
+<nav class="site-nav" aria-label="Secciones"><a href="/">Consultoría</a><a href="formacion.html" aria-current="page">Formación</a></nav>
+<div class="discipline-tag">Psicosocionomía · Formación para equipos</div>
+</div>
+
+<div class="balance-rule"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+
+<div class="hero">
+
+<div class="identity-block">
+<h1>Formación para equipos que necesitan entenderse mejor, no motivarse más.</h1>
+<p class="lede-quote">
+"Hacen reuniones que no sacan nada, se copian en todos los correos y casi nadie habla con nadie.
+Un curso genérico de comunicación no lo arregla. Un taller que parte de cómo funciona tu equipo, sí."
+</p>
+<p class="concept-note">
+No son cursos de habilidades blandas. Son talleres construidos sobre la <strong>Psicosocionomía</strong> y el <strong>Análisis Transaccional</strong>: tu equipo trabaja con sus propias situaciones y sale con acuerdos concretos para el día siguiente.
+</p>
+</div>
+
+<div class="pillars-block">
+<h2>Cómo es un taller</h2>
+<div class="pillars">
+<div class="pillar">
+<div class="tag">Antes</div>
+<p>Una conversación y unas preguntas sobre tu equipo, para <strong>adaptar el taller a su realidad</strong> y no a un temario genérico.</p>
+</div>
+<div class="pillar">
+<div class="tag">Durante</div>
+<p>El equipo trabaja con <strong>situaciones reales suyas</strong>, no con casos de manual, y sale con acuerdos concretos.</p>
+</div>
+<div class="pillar">
+<div class="tag">Después</div>
+<p>Te dejamos un <strong>resumen de una página</strong> con los acuerdos y las señales a vigilar.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="catalog-block">
+<h2>Talleres</h2>
+<p class="catalog-intro">Cada taller se puede contratar suelto, combinado con otros o como programa a lo largo de varias semanas. Si no ves exactamente lo que necesita tu equipo, lo diseñamos contigo.</p>
+<div class="workshops">
+<div class="workshop"><div class="num">01</div><div><h3>Mapa de talento del equipo</h3><p>Personas competentes que se desgastan porque trabajan de formas opuestas.</p></div><div class="dur">3,5 h</div></div>
+<div class="workshop"><div class="num">02</div><div><h3>Economía del reconocimiento</h3><p>Gente que trabaja al 60% porque nadie le devuelve nada.</p></div><div class="dur">3 h</div></div>
+<div class="workshop"><div class="num">03</div><div><h3>Salir del triángulo: quejas, rescates y culpas</h3><p>El que siempre rescata, el que siempre critica, el que siempre «no puede».</p></div><div class="dur">3 h</div></div>
+<div class="workshop"><div class="num">04</div><div><h3>Comunicación entre áreas</h3><p>Silos, correos con copia a todos y ninguna conversación real.</p></div><div class="dur">3-4 h</div></div>
+<div class="workshop"><div class="num">05</div><div><h3>Reuniones que avanzan</h3><p>Mucho movimiento, poco avance: la reunión no sale y el presupuesto no se envía.</p></div><div class="dur">2,5-3 h</div></div>
+<div class="workshop"><div class="num">06</div><div><h3>Liderar con el estado emocional</h3><p>El ambiente del equipo cambia según cómo entra el jefe. Para mandos y dirección.</p></div><div class="dur">4 h</div></div>
+<div class="workshop"><div class="num">07</div><div><h3>Cambio sin resistencia</h3><p>El proceso nuevo está bien diseñado y nadie lo adopta.</p></div><div class="dur">3 h</div></div>
+<div class="workshop"><div class="num">08</div><div><h3>Cooperar de verdad</h3><p>Equipo nuevo, fusión de servicios o rotación alta: personas juntas que aún no cooperan.</p></div><div class="dur">4 h o jornada</div></div>
+<div class="workshop"><div class="num">09</div><div><h3>Prevención del desgaste relacional</h3><p>Bajas que nunca llegan a materializarse, pero que ya están costando rendimiento.</p></div><div class="dur">3 h</div></div>
+<div class="workshop"><div class="num">10</div><div><h3>Conversaciones difíciles sin confrontación</h3><p>Lo que no se dice en la reunión se dice en el pasillo.</p></div><div class="dur">3 h</div></div>
+</div>
+</div>
+
+<div class="balance-rule"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+
+<div class="who-band">
+<h2>Para quién</h2>
+<p>
+Direcciones de <strong>Recursos Humanos, talento y formación</strong>, y responsables de equipo, en empresas e instituciones públicas o privadas.
+</p>
+</div>
+
+<div class="who-band">
+<h2>Antes de formar</h2>
+<p>
+Si lo que te preocupa no es una situación concreta, sino <strong>entender qué está pasando puertas adentro</strong>, empieza por la <a class="bridge-link" href="/">consultoría</a>.
+</p>
+</div>
+
+<div class="cta-band">
+<p class="cta-text">Cuéntame qué le pasa a tu equipo y te digo qué taller encaja.</p>
+<a class="cta-button" href="mailto:contacto@praxiopsn.com?subject=Consulta%20formaci%C3%B3n">Escríbeme y lo vemos →</a>
+</div>
+
+<div class="bio-block">
+<img class="bio-photo" src="jonatan-perez-praxio.jpg" alt="Jonatan Pérez, fundador de Praxio PSN Consulting">
+<p class="bio-text">Antes de la consultoría, pasé más de una década dentro de fábricas, almacenes y equipos de producción — la mirada de sistema no me viene de la teoría, sino de haberlo vivido por dentro. Me formé junto a Georges Escribano, creador de la Psicosocionomía —una disciplina centrada en cómo se relaciona el sistema, no en diagnosticar a las personas—, y hoy coordino el primer máster oficial de PSN en España.</p>
+</div>
+
+<div class="contact">
+<div class="contact-id">
+<p class="name">Jonatan Pérez</p>
+<p class="role">Psicosociónomo · Consultor Estratégico en Dinámicas Relacionales</p>
+<div class="contact-links">
+<a href="mailto:contacto@praxiopsn.com">
+<span class="label">Email</span>
+<span class="value">contacto@praxiopsn.com</span>
+</a>
+<a href="tel:+34650858883">
+<span class="label">Teléfono</span>
+<span class="value">+34 650 858 883</span>
+</a>
+</div>
+</div>
+<div class="contact-firm">
+<div class="firm-name">Praxio PSN Consulting</div>
+<div>Consultoría de Psicosocionomía (PSN)</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

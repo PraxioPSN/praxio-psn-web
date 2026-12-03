@@ -456,6 +456,23 @@ to{ opacity:1; transform: translateY(0); }
 }
 }
 
+
+.site-nav{display:flex;gap:26px;align-items:center;}
+.site-nav a{font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:var(--graphite-45);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease;}
+.site-nav a:hover{color:var(--graphite);}
+.site-nav a[aria-current="page"]{color:var(--graphite);border-bottom-color:var(--sage);}
+.catalog-block h2{font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--graphite-45);margin:0 0 8px 0;}
+.catalog-intro{margin:0 0 20px 0;font-size:15.5px;line-height:1.6;color:var(--graphite-70);max-width:70ch;}
+.workshops{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,5vw,72px);border-top:1px solid var(--graphite-12);}
+.workshop{display:grid;grid-template-columns:34px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--graphite-12);align-items:start;}
+.workshop .num{font-size:12px;font-weight:600;color:var(--sage-dark);padding-top:2px;}
+.workshop h3{font-size:15.5px;font-weight:600;margin:0 0 5px 0;color:var(--graphite);}
+.workshop p{margin:0;font-size:14px;line-height:1.55;color:var(--graphite-70);}
+.workshop .dur{font-size:12px;font-weight:600;letter-spacing:0.04em;color:var(--graphite-45);white-space:nowrap;padding-top:2px;}
+.bridge-link{color:var(--white);font-weight:600;text-decoration:none;border-bottom:1px solid var(--sage);}
+@media (max-width:880px){.workshops{grid-template-columns:1fr;}}
+@media (max-width:520px){.workshop{grid-template-columns:30px 1fr;}.workshop .dur{grid-column:2;}.site-nav{gap:18px;}}
+
 </style>
 </head>
 <body>
@@ -473,6 +490,7 @@ to{ opacity:1; transform: translateY(0); }
 <span class="praxio">Praxio</span><span class="descriptor">PSN CONSULTING</span>
 </div>
 </div>
+<nav class="site-nav" aria-label="Secciones"><a href="/" aria-current="page">Consultoría</a><a href="formacion.html">Formación</a></nav>
 <div class="discipline-tag">Psicosocionomía · Consultoría Corporativa</div>
 </div>
 
@@ -483,9 +501,9 @@ to{ opacity:1; transform: translateY(0); }
 <div class="identity-block">
 <h1>El rendimiento de tu empresa depende de cómo se relaciona tu gente.</h1>
 <p class="lede-quote">
-“Hay empleados que llevan meses trabajando al 60% sin que nadie lo llame por su nombre.
+"Hay empleados que llevan meses trabajando al 60% sin que nadie lo llame por su nombre.
 No están de baja, no han dimitido, simplemente han dejado de estar ahí. Eso cuesta más
-que una baja, y no sale en ninguna hoja de Excel de RRHH.”
+que una baja, y no sale en ninguna hoja de Excel de RRHH."
 </p>
 <p class="concept-note">
 Yo soy la persona que entra en tu organización y encuentra dónde está pasando esto
